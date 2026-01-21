@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Premium Quiz App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="container">
+    <!-- Start Screen -->
+    <div id="start-screen" class="start-screen fade-in">
+      <h1>Quiz Master</h1>
+      <p>Kiểm tra kiến thức của bạn với các câu hỏi trắc nghiệm (MCQ) và Đúng/Sai (T/F).</p>
+
+      <div class="input-group">
+        <input type="text" id="student-name" placeholder="Họ và tên" autocomplete="off">
+        <input type="text" id="student-class" placeholder="Lớp" autocomplete="off">
+        <p id="input-error" class="error-msg hidden">Vui lòng nhập đầy đủ thông tin!</p>
+      </div>
+
+      <button id="start-btn" class="btn">Bắt đầu ngay</button>
+    </div>
+
+    <!-- Quiz Screen -->
+    <div id="quiz-screen" class="quiz-screen hidden">
+      <div class="quiz-header">
+        <span id="timer" class="timer"></span>
+        <div class="progress-bar">
+          <div id="progress-fill" class="progress-fill"></div>
+        </div>
+        <span id="question-count" class="question-count">1/5</span>
+      </div>
+
+      <div id="question-container" class="fade-in">
+        <!-- Questions will be injected here -->
+      </div>
+
+      <div class="quiz-footer">
+        <button id="prev-btn" class="btn btn-secondary hidden">Quay lại</button>
+        <button id="next-btn" class="btn">Tiếp tục</button>
+        <button id="finish-btn" class="btn hidden">Nộp bài</button>
+      </div>
+    </div>
+
+    <!-- Result Screen -->
+    <div id="result-screen" class="result-screen hidden fade-in">
+      <h2>Kết quả của bạn</h2>
+      <div class="score-circle" id="score-circle">
+        <div class="score-inner">
+          <span id="final-score" class="score-number">0</span>
+          <span id="total-score" class="score-total">/ 0</span>
+        </div>
+      </div>
+      <p id="score-message" class="score-message">Làm tốt lắm!</p>
+      <button id="restart-btn" class="btn">Làm lại bài thi</button>
+    </div>
+  </div>
+
+  <script type="module" src="script.js"></script>
+</body>
+
+</html>
